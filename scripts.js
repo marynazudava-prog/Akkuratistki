@@ -38,14 +38,14 @@ const TRANSLATIONS = {
     "prices_title": "Pricing",
     "prices_desc": "We offer transparent, value-based pricing models. Each project is unique, requiring a customized precision plan.",
     "price_1_title": "Basic Cleaning",
-    "price_1_desc": "Complete interior cleaning for maintained spaces.",
+    "price_1_desc": "Cleaning is limited to easily accessible areas (we do not move furniture or climb onto/into cabinets).",
     "price_2_title": "Comprehensive Cleaning",
     "price_2_desc": "Deep cleaning of surfaces, furniture, and appliances—both inside and out. We will move everything we can and reach into every hidden nook and cranny.",
     "price_3_title": "Post-Renovation Cleaning",
     "price_3_desc": "Includes deep cleaning of all affected surfaces. Particular attention is paid to construction dust and paint stains.",
     "price_4_title": "Upholstery & Carpet Cleaning",
     "price_4_desc": "95% of orders are simply for a refresh. However, if needed, we have powerful 4.5-atmosphere water vacuums and pro-grade cleaners to tackle tough stains like pet accidents, food spills, ink, and even blood (though some spots can be tricky).",
-    "price_4_includes": "2-seat couch and 2 small pillows.",
+    "price_4_includes": "2-seat couch and 2 pillows.",
     "price_5_title": "Commercial Spaces",
     "price_5_desc": "Keep your office or salon space spotless. We provide deep, hygienic cleaning for high-traffic areas where cleanliness matters most.",
     "price_5_includes": " ",
@@ -178,7 +178,23 @@ const TRANSLATIONS = {
     "form_email_placeholder": "Email",
     "form_hide_contact": "Hide Contact Form",
     "form_offline_message": "The form is currently offline. Please give us a call at +48452414234",
-    "price_popular_tag": "Most Popular"
+    "price_popular_tag": "Most Popular",
+    "cookie_banner_title": "Your Privacy Choices",
+    "cookie_banner_desc": "We use cookies and similar technologies to ensure seamless operation, analyze website traffic, and provide you with a personalized experience in accordance with Polish and EU privacy regulations (GDPR / PKE).",
+    "cookie_btn_accept_all": "Accept All",
+    "cookie_btn_reject_all": "Reject Non-Essential",
+    "cookie_btn_customize": "Customize",
+    "cookie_btn_save_preferences": "Save Preferences",
+    "cookie_modal_title": "Cookie Preferences",
+    "cookie_modal_desc": "You can customize your consent settings below. Strictly necessary cookies cannot be disabled as they are required for basic site operations.",
+    "cookie_cat_necessary_title": "Essential",
+    "cookie_cat_necessary_desc": "Required for site navigation, security, and remembering language or service preferences.",
+    "cookie_cat_analytics_title": "Analytics",
+    "cookie_cat_analytics_desc": "Helps us anonymously understand how visitors interact with our website to optimize services.",
+    "cookie_cat_marketing_title": "Marketing & Personalization",
+    "cookie_cat_marketing_desc": "Used to deliver relevant content and measure marketing effectiveness.",
+    "cookie_always_active": "Always Active",
+    "cookie_settings_btn": "Cookie Settings"
   },
   "pl": {
     "nav_home": "Start",
@@ -203,14 +219,14 @@ const TRANSLATIONS = {
     "prices_title": "Cennik",
     "prices_desc": "Oferujemy przejrzyste, oparte na wartości modele cenowe. Każdy projekt jest wyjątkowy.",
     "price_1_title": "Podstawowe Sprzątanie",
-    "price_1_desc": "Kompletne czyszczenie wnętrz dla utrzymanych przestrzeni.",
+    "price_1_desc": "Sprzątanie ogranicza się do łatwo dostępnych miejsc (nie przesuwamy mebli ani nie wspinamy się na szafki ani do ich wnętrza).",
     "price_2_title": "Sprzątanie Ogólne",
     "price_2_desc": "Gruntowne czyszczenie powierzchni, mebli oraz sprzętów – zarówno z zewnątrz, jak i wewnątrz. Przesuniemy wszystko, co możliwe, i dotrzemy do każdego ukrytego zakamarka.",
     "price_3_title": "Sprzątanie po Remoncie",
     "price_3_desc": "Obejmuje gruntowne czyszczenie wszystkich dotkniętych zabrudzeniami powierzchni. Szczególną uwagę zwraca się na pył budowlany i ślady farby.",
     "price_4_title": "Pranie tapicerki i dywanów",
     "price_4_desc": "95% zamówień dotyczy jedynie odświeżenia. W razie potrzeby dysponujemy jednak wydajnymi odkurzaczami oraz profesjonalnej chemii, by usunąć trudne plamy, takie jak mocz zwierząt, jedzenie, markery czy krew (choć nie możemy zagwarantować jej całkowitego usunięcia).",
-    "price_4_includes": "Kanapa 2-osobowa i 2 małe poduszki.",
+    "price_4_includes": "Kanapa 2-osobowa i 2 poduszki.",
     "price_5_title": "Komercyjne Mieszkanie",
     "price_5_desc": "Zadbaj o higienę w biurze lub salonie. Zapewniamy profesjonalne sprzątanie miejsc o dużym natężeniu ruchu, gdzie czystość to podstawa.",
     "price_5_includes": " ",
@@ -348,7 +364,23 @@ const TRANSLATIONS = {
     "mattress_type_single_both_sides": "Pojedynczy - Obie strony",
     "mattress_type_single_one_side": "Pojedynczy - Jedna strona",
     "mattress_type_twin_both_sides": "Podwójny - Obie strony",
-    "mattress_type_twin_one_side": "Podwójny - Jedna strona"
+    "mattress_type_twin_one_side": "Podwójny - Jedna strona",
+    "cookie_banner_title": "Twoja prywatność i pliki cookies",
+    "cookie_banner_desc": "Używamy plików cookies i podobnych technologii, aby zapewnić poprawne działanie serwisu, analizować ruch oraz dostosowywać treści do Twoich potrzeb zgodnie z polskim Prawem komunikacji elektronicznej (PKE) i RODO.",
+    "cookie_btn_accept_all": "Zaakceptuj wszystkie",
+    "cookie_btn_reject_all": "Odrzuć opcjonalne",
+    "cookie_btn_customize": "Ustawienia",
+    "cookie_btn_save_preferences": "Zapisz preferencje",
+    "cookie_modal_title": "Preferencje plików cookies",
+    "cookie_modal_desc": "Możesz dostosować swoje zgody poniżej. Niezbędne pliki cookies nie mogą zostać wyłączone, gdyż są wymagane do poprawnego działania witryny.",
+    "cookie_cat_necessary_title": "Niezbędne",
+    "cookie_cat_necessary_desc": "Wymagane do poruszania się po stronie, bezpieczeństwa oraz zapamiętywania preferencji językowych i wyceny.",
+    "cookie_cat_analytics_title": "Analityczne",
+    "cookie_cat_analytics_desc": "Pomagają nam anonimowo badać, jak użytkownicy korzystają ze strony, co pozwala na ciągłe podnoszenie jakości usług.",
+    "cookie_cat_marketing_title": "Marketingowe i personalizacja",
+    "cookie_cat_marketing_desc": "Służą do dostosowywania wyświetlanych treści i weryfikacji skuteczności kampanii promocyjnych.",
+    "cookie_always_active": "Zawsze aktywne",
+    "cookie_settings_btn": "Ustawienia cookies"
   },
   "ru": {
     "nav_home": "Главная",
@@ -373,14 +405,14 @@ const TRANSLATIONS = {
     "prices_title": "Цены",
     "prices_desc": "Прозрачные модели ценообразования. Каждый проект уникален.",
     "price_1_title": "Поддерживающая Уборка",
-    "price_1_desc": "Полная внутренняя уборка для помещений под постоянным присмотром.",
+    "price_1_desc": "Уборка помещения только в легко доступных местах (не двигаем мебель, не лазим на/в шкафы)",
     "price_2_title": "Генеральная уборка",
     "price_2_desc": "Интенсивная чистка поверхностей, мебели и техники, внутри и снаружи. Мы отодвинем все что сможем и дотянемся до всех тайных закутков.",
     "price_3_title": "Уборка После Ремонта",
     "price_3_desc": "Включает глубокую очистку всех затронутых поверхностей. Основное внимание уделяется  строительной пыли и пятнам краски.",
     "price_4_title": "Чистка мягкой мебели и ковров",
     "price_4_desc": "95% заказов - просто освежить. Но если нужно, у нас есть мощные пылесосы (4,5 атм) и профессиональная химия, которые справятся с любыми пятнами: от еды и маркеров до мочи животных и даже крови (без гарантии полного удаления).",
-    "price_4_includes": "2-х местный диван и 2 маленькие подушки.",
+    "price_4_includes": "2-х местный диван и 2 подушки.",
     "price_5_title": "Коммерческие Пространства",
     "price_5_desc": "Безупречная чистота для офисов и салонов. Мы обеспечиваем высокий стандарт гигиены в помещениях с большой проходимостью.",
     "price_5_includes": " ",
@@ -518,7 +550,23 @@ const TRANSLATIONS = {
     "mattress_type_single_both_sides": "Одиночный - Две стороны",
     "mattress_type_single_one_side": "Одиночный - Одна сторона",
     "mattress_type_twin_both_sides": "Двойной - Две стороны",
-    "mattress_type_twin_one_side": "Двойной - Одна сторона"
+    "mattress_type_twin_one_side": "Двойной - Одна сторона",
+    "cookie_banner_title": "Ваша конфиденциальность и cookies",
+    "cookie_banner_desc": "Мы используем файлы cookie и аналогичные технологии для стабильной работы сайта, анализа посещаемости и предоставления персонализированного сервиса в соответствии с законодательством Польши (PKE) и GDPR.",
+    "cookie_btn_accept_all": "Принять все",
+    "cookie_btn_reject_all": "Отклонить необязательные",
+    "cookie_btn_customize": "Настройки",
+    "cookie_btn_save_preferences": "Сохранить настройки",
+    "cookie_modal_title": "Настройки файлов cookie",
+    "cookie_modal_desc": "Вы можете настроить параметры согласия ниже. Обязательные файлы cookie не могут быть отключены, так как они необходимы для базового функционирования сайта.",
+    "cookie_cat_necessary_title": "Необходимые",
+    "cookie_cat_necessary_desc": "Требуются для навигации, безопасности и сохранения языковых настроек и параметров расчета.",
+    "cookie_cat_analytics_title": "Аналитические",
+    "cookie_cat_analytics_desc": "Помогают нам анонимно изучать взаимодействие пользователей с сайтом для постоянного улучшения качества сервиса.",
+    "cookie_cat_marketing_title": "Маркетинговые и персонализация",
+    "cookie_cat_marketing_desc": "Используются для отображения актуального контента и оценки эффективности рекламных кампаний.",
+    "cookie_always_active": "Всегда активны",
+    "cookie_settings_btn": "Настройки cookie"
   }
 };
 // TRANSLATIONS_END
@@ -1053,14 +1101,6 @@ function initMapWithData(comprehensiveData) {
     }
   }
 
-  if (postalInput) {
-    postalInput.addEventListener("input", evaluatePostalCode);
-  }
-
-  if (locationButton) {
-    locationButton.addEventListener("click", handleGeolocationCheck);
-  }
-
   function setActiveCoverageLayer(layerName) {
     const nextLayer = coverageLayers[layerName];
     if (!nextLayer || activeCoverageLayer === nextLayer) return;
@@ -1077,13 +1117,9 @@ function initMapWithData(comprehensiveData) {
     const zoom = map.getZoom();
     if (zoom < 12) {
       setActiveCoverageLayer("outline");
-      return;
-    }
-    if (zoom < 15) {
+    } else {
       setActiveCoverageLayer("zones");
-      return;
     }
-    setActiveCoverageLayer("zones");
   }
 
   function hydrateCoverageLayers(payload) {
@@ -1269,7 +1305,7 @@ window.serviceState = {
 };
 
 // New form state
-window.WINDOW_PRICE = 15;
+window.WINDOW_PRICE = 0;
 window.newFormState = {
   selectedSection: 'rooms',
   selectedRoomType: null,
@@ -1634,7 +1670,7 @@ function initNewFormWithData(comprehensiveData) {
   }
   const windowUnitPriceEl = document.getElementById('window-unit-price');
   if (windowUnitPriceEl) {
-    windowUnitPriceEl.textContent = window.WINDOW_PRICE || 15;
+    windowUnitPriceEl.textContent = window.WINDOW_PRICE || 0;
   }
   
   // Check if new form elements exist
@@ -3239,7 +3275,7 @@ function calculateNewFormPrice() {
   
   // Windows pricing
   if (window.newFormState.windows > 0) {
-    const windowUnitPrice = window.WINDOW_PRICE || 15;
+    const windowUnitPrice = window.WINDOW_PRICE || 0;
     total += window.newFormState.windows * windowUnitPrice;
   }
   
@@ -3598,11 +3634,158 @@ function addMissingTranslations() {
   });
 }
 
+// ============================================================================
+// Cookie Consent & Privacy Manager (Poland PKE / GDPR Compliant)
+// ============================================================================
+const COOKIE_CONSENT_KEY = 'akk_cookie_consent_v1';
+
+window.CookieConsent = {
+  getConsent() {
+    try {
+      const data = localStorage.getItem(COOKIE_CONSENT_KEY);
+      return data ? JSON.parse(data) : null;
+    } catch (e) {
+      return null;
+    }
+  },
+
+  setConsent(preferences) {
+    const payload = {
+      necessary: true,
+      analytics: Boolean(preferences.analytics),
+      marketing: Boolean(preferences.marketing),
+      timestamp: new Date().toISOString(),
+      version: 1
+    };
+    try {
+      localStorage.setItem(COOKIE_CONSENT_KEY, JSON.stringify(payload));
+    } catch (e) {
+      console.error('Failed to save cookie consent:', e);
+    }
+    this.applyConsent(payload);
+    this.hideBanner();
+    this.hideModal();
+    this.showFloatingTrigger();
+  },
+
+  applyConsent(consent) {
+    window.userCookieConsent = consent;
+    appLog('Cookie consent updated:', consent);
+    if (consent.analytics) {
+      // Trigger analytics initialization when enabled
+      window.dispatchEvent(new CustomEvent('cookie_consent_analytics_granted'));
+    }
+    if (consent.marketing) {
+      // Trigger marketing initialization when enabled
+      window.dispatchEvent(new CustomEvent('cookie_consent_marketing_granted'));
+    }
+  },
+
+  showBanner() {
+    const banner = document.getElementById('cookie-banner');
+    if (banner) {
+      banner.classList.remove('hidden');
+    }
+  },
+
+  hideBanner() {
+    const banner = document.getElementById('cookie-banner');
+    if (banner) {
+      banner.classList.add('hidden');
+    }
+  },
+
+  showModal() {
+    const modal = document.getElementById('cookie-modal');
+    if (!modal) return;
+    const current = this.getConsent() || { analytics: false, marketing: false };
+    const analyticsToggle = document.getElementById('cookie-toggle-analytics');
+    const marketingToggle = document.getElementById('cookie-toggle-marketing');
+    if (analyticsToggle) analyticsToggle.checked = Boolean(current.analytics);
+    if (marketingToggle) marketingToggle.checked = Boolean(current.marketing);
+    modal.classList.remove('hidden');
+  },
+
+  hideModal() {
+    const modal = document.getElementById('cookie-modal');
+    if (modal) {
+      modal.classList.add('hidden');
+    }
+  },
+
+  showFloatingTrigger() {
+    const trigger = document.getElementById('cookie-floating-trigger');
+    if (trigger) {
+      trigger.classList.remove('hidden');
+    }
+  },
+
+  init() {
+    const existing = this.getConsent();
+
+    // Bind banner buttons
+    const acceptBtn = document.getElementById('cookie-btn-accept');
+    const rejectBtn = document.getElementById('cookie-btn-reject');
+    const customizeBtn = document.getElementById('cookie-btn-customize');
+
+    acceptBtn?.addEventListener('click', () => {
+      this.setConsent({ analytics: true, marketing: true });
+    });
+
+    rejectBtn?.addEventListener('click', () => {
+      this.setConsent({ analytics: false, marketing: false });
+    });
+
+    customizeBtn?.addEventListener('click', () => {
+      this.showModal();
+    });
+
+    // Bind modal buttons
+    const modalClose = document.getElementById('cookie-modal-close');
+    const modalSave = document.getElementById('cookie-modal-save');
+    const modalAcceptAll = document.getElementById('cookie-modal-accept-all');
+
+    modalClose?.addEventListener('click', () => {
+      this.hideModal();
+    });
+
+    modalSave?.addEventListener('click', () => {
+      const analyticsChecked = document.getElementById('cookie-toggle-analytics')?.checked || false;
+      const marketingChecked = document.getElementById('cookie-toggle-marketing')?.checked || false;
+      this.setConsent({ analytics: analyticsChecked, marketing: marketingChecked });
+    });
+
+    modalAcceptAll?.addEventListener('click', () => {
+      this.setConsent({ analytics: true, marketing: true });
+    });
+
+    // Bind triggers to re-open settings
+    const floatingTrigger = document.getElementById('cookie-floating-trigger');
+    floatingTrigger?.addEventListener('click', () => {
+      this.showModal();
+    });
+
+    const footerBtn = document.getElementById('footer-cookie-settings-btn');
+    footerBtn?.addEventListener('click', () => {
+      this.showModal();
+    });
+
+    // If no prior consent, show the banner; otherwise apply existing choice
+    if (!existing) {
+      this.showBanner();
+    } else {
+      this.applyConsent(existing);
+      this.showFloatingTrigger();
+    }
+  }
+};
+
 // Initialize the application when DOM is ready
 document.addEventListener("DOMContentLoaded", async ()=>{
   appLog('DOMContentLoaded fired');
   initLanguage();
   addMissingTranslations();
+  window.CookieConsent.init();
   const yearEl=document.getElementById("copyright-year");
   if(yearEl)yearEl.textContent=new Date().getFullYear();
   initCityBranding(document.querySelector("select"));

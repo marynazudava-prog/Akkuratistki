@@ -528,7 +528,7 @@
                   <div class="flex items-center gap-2">
                     <input type="number" id="windows-count" min="0" value="0"
                       class="w-20 p-2 border border-primary/30 rounded-lg text-center">
-                    <span class="text-on-surface/60">x <span id="window-unit-price">15</span> PLN</span>
+                    <span class="text-on-surface/60">x <span id="window-unit-price">0</span> PLN</span>
                   </div>
                 </div>
               </div>
@@ -618,6 +618,12 @@
           data-i18n="nav_coverage">Coverage</a>
         <a class="text-sm text-white/60 hover:text-primary transition-luxury font-medium" href="#contact"
           data-i18n="nav_contact">Contact</a>
+        <a class="text-sm text-white/60 hover:text-primary transition-luxury font-medium"
+          href="https://akkademy.akkuratistki.com" target="_blank" rel="noopener noreferrer"
+          aria-label="Akkademy — Professional Cleaning Certification Program">Akkademy</a>
+        <button type="button" id="footer-cookie-settings-btn"
+          class="text-left text-sm text-white/40 hover:text-primary transition-luxury font-medium flex items-center gap-2 cursor-pointer"
+          data-i18n="cookie_settings_btn">Cookie Settings</button>
       </div>
       <div class="flex flex-col gap-6">
         <h4 class="text-[10px] tracking-[0.2em] uppercase font-bold text-white/40">Social</h4>
@@ -635,6 +641,102 @@
       </div>
     </div>
   </footer>
+
+  <!-- Cookie Consent Banner (Poland PKE / GDPR Compliant) -->
+  <aside id="cookie-banner" role="dialog" aria-modal="true" aria-labelledby="cookie-banner-title" aria-describedby="cookie-banner-desc"
+    class="fixed bottom-4 left-4 right-4 md:left-8 md:right-auto md:max-w-xl z-50 p-6 md:p-8 bg-white/95 dark:bg-[#1a1c23]/95 backdrop-blur-xl rounded-2xl shadow-[0_20px_60px_rgba(48,52,64,0.18)] transition-all duration-300 hidden">
+    <div class="flex items-start gap-4">
+      <div class="w-10 h-10 rounded-xl bg-primary/20 flex items-center justify-center shrink-0 text-on-surface">
+        <span class="material-symbols-outlined text-2xl">cookie</span>
+      </div>
+      <div class="flex-1">
+        <h3 id="cookie-banner-title" class="font-headline text-lg md:text-xl text-on-surface dark:text-white font-bold mb-2" data-i18n="cookie_banner_title">Your Privacy Choices</h3>
+        <p id="cookie-banner-desc" class="text-xs md:text-sm text-on-surface/80 dark:text-white/80 leading-relaxed mb-6" data-i18n="cookie_banner_desc">
+          We use cookies and similar technologies to ensure seamless operation, analyze website traffic, and provide you with a personalized experience in accordance with Polish and EU privacy regulations (GDPR / PKE).
+        </p>
+        <!-- Equal size, height, and width for all buttons across all languages -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full items-stretch">
+          <button type="button" id="cookie-btn-accept"
+            class="w-full min-h-[54px] py-2.5 px-3 text-[11px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wide leading-tight bg-on-surface text-primary rounded-xl hover:opacity-95 transition-luxury flex items-center justify-center text-center cursor-pointer shadow-sm break-words"
+            data-i18n="cookie_btn_accept_all">Accept All</button>
+          <button type="button" id="cookie-btn-reject"
+            class="w-full min-h-[54px] py-2.5 px-3 text-[11px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wide leading-tight bg-on-surface text-primary rounded-xl hover:opacity-95 transition-luxury flex items-center justify-center text-center cursor-pointer shadow-sm break-words"
+            data-i18n="cookie_btn_reject_all">Reject Non-Essential</button>
+          <button type="button" id="cookie-btn-customize"
+            class="w-full min-h-[54px] py-2.5 px-3 text-[11px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wide leading-tight text-on-surface/90 dark:text-white/90 hover:text-primary transition-luxury flex items-center justify-center text-center cursor-pointer bg-black/5 dark:bg-white/5 rounded-xl border border-transparent hover:border-primary/20 break-words"
+            data-i18n="cookie_btn_customize">Customize</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Cookie Preferences Modal -->
+  <div id="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title"
+    class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-all duration-300 hidden">
+    <div class="bg-white dark:bg-[#1a1c23] text-on-surface dark:text-white w-full max-w-xl rounded-3xl p-6 md:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-black/5 dark:border-white/10 mb-6">
+        <h3 id="cookie-modal-title" class="font-headline text-2xl font-bold" data-i18n="cookie_modal_title">Cookie Preferences</h3>
+        <button type="button" id="cookie-modal-close" class="p-2 rounded-full hover:bg-black/5 dark:hover:bg-white/5 text-on-surface/60 dark:text-white/60 transition-luxury cursor-pointer" aria-label="Close">
+          <span class="material-symbols-outlined text-xl">close</span>
+        </button>
+      </div>
+      <p class="text-sm text-on-surface/75 dark:text-white/75 mb-6" data-i18n="cookie_modal_desc">
+        You can customize your consent settings below. Strictly necessary cookies cannot be disabled as they are required for basic site operations.
+      </p>
+
+      <div class="space-y-4 mb-8">
+        <!-- Essential Cookies (Locked) -->
+        <div class="p-4 rounded-2xl bg-black/5 dark:bg-white/5">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-sm" data-i18n="cookie_cat_necessary_title">Essential</span>
+            <span class="text-xs font-semibold px-2 py-1 bg-primary/20 text-on-surface dark:text-primary rounded-md" data-i18n="cookie_always_active">Always Active</span>
+          </div>
+          <p class="text-xs text-on-surface/70 dark:text-white/70" data-i18n="cookie_cat_necessary_desc">
+            Required for site navigation, security, and remembering language or service preferences.
+          </p>
+        </div>
+
+        <!-- Analytics Cookies -->
+        <div class="p-4 rounded-2xl bg-black/5 dark:bg-white/5">
+          <div class="flex items-center justify-between mb-2">
+            <label for="cookie-toggle-analytics" class="font-bold text-sm cursor-pointer" data-i18n="cookie_cat_analytics_title">Analytics</label>
+            <input type="checkbox" id="cookie-toggle-analytics" class="w-5 h-5 rounded accent-[#303440] cursor-pointer" />
+          </div>
+          <p class="text-xs text-on-surface/70 dark:text-white/70" data-i18n="cookie_cat_analytics_desc">
+            Helps us anonymously understand how visitors interact with our website to optimize services.
+          </p>
+        </div>
+
+        <!-- Marketing Cookies -->
+        <div class="p-4 rounded-2xl bg-black/5 dark:bg-white/5">
+          <div class="flex items-center justify-between mb-2">
+            <label for="cookie-toggle-marketing" class="font-bold text-sm cursor-pointer" data-i18n="cookie_cat_marketing_title">Marketing & Personalization</label>
+            <input type="checkbox" id="cookie-toggle-marketing" class="w-5 h-5 rounded accent-[#303440] cursor-pointer" />
+          </div>
+          <p class="text-xs text-on-surface/70 dark:text-white/70" data-i18n="cookie_cat_marketing_desc">
+            Used to deliver relevant content and measure marketing effectiveness.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 pt-2">
+        <button type="button" id="cookie-modal-save"
+          class="flex-1 py-3 px-5 text-sm font-bold uppercase tracking-wider bg-on-surface text-primary rounded-xl hover:opacity-95 transition-luxury text-center cursor-pointer"
+          data-i18n="cookie_btn_save_preferences">Save Preferences</button>
+        <button type="button" id="cookie-modal-accept-all"
+          class="flex-1 py-3 px-5 text-sm font-bold uppercase tracking-wider bg-primary/30 text-on-surface dark:text-white rounded-xl hover:bg-primary/40 transition-luxury text-center cursor-pointer"
+          data-i18n="cookie_btn_accept_all">Accept All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Persistent Floating Trigger for Revoking/Changing Consent -->
+  <button type="button" id="cookie-floating-trigger" aria-label="Cookie Settings"
+    class="fixed bottom-4 left-4 z-40 p-3 bg-white/90 dark:bg-[#1a1c23]/90 text-on-surface dark:text-white rounded-full shadow-[0_10px_30px_rgba(48,52,64,0.15)] hover:scale-110 backdrop-blur-md transition-luxury cursor-pointer hidden group"
+    title="Cookie Settings">
+    <span class="material-symbols-outlined text-xl flex items-center justify-center">cookie</span>
+  </button>
+
   <script src="scripts.js" defer></script>
 </body>
 
